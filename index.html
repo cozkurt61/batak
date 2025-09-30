@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Batak Oyunu</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<button class="new-game-btn" id="new-game-btn">Yeni Oyun</button>
+	<div class="table-container">
+		<div class="table-area">
+			<div class="table-player table-player-left">
+				<div class="player-name">Oyuncu 2</div>
+				<div class="player-score">El: 0 | Puan: 0</div>
+			</div>
+			<div class="table-player table-player-top">
+				<div class="player-name">Oyuncu 3</div>
+				<div class="player-score">El: 0 | Puan: 0</div>
+			</div>
+			<div class="table-player table-player-right">
+				<div class="player-name">Oyuncu 4</div>
+				<div class="player-score">El: 0 | Puan: 0</div>
+			</div>
+			<div class="table-center">
+				<div class="played-cards" id="played-cards"></div>
+			</div>
+			<div class="table-player table-player-bottom">
+				<div class="player-name active">siz</div>
+				<div class="player-score">El: 0 | Puan: 0</div>
+				<div class="my-cards-area">
+					<div class="my-cards-row" id="my-cards-row-1"></div>
+					<div class="my-cards-row" id="my-cards-row-2"></div>
+				</div>
+			</div>
+			<div class="trump-suit-corner">
+				Koz: <span id="trump-symbol">♠</span>
+			</div>
+		</div>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
